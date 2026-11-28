@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am a data and software engineer and data analyst with an MSc in Data, Inequality and Society (University of Edinburgh) and a BSc in Computing. I mainly work in Python and SQL, building data pipelines, databases and analysis tools
+I have a MSc in Data, Inequality and Society (University of Edinburgh) and a BSc in Computing (University of Greenwich). I mainly work in Python and SQL, building data pipelines, databases and analysis tools
 <!--
 **ChikondiBanda1/ChikondiBanda1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
